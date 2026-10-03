@@ -49,13 +49,19 @@ LibraNet is a responsive, installable web application for a library. It supports
 
 <!-- Replace these with real screenshots saved in a /screenshots folder -->
 
-| Login | Browse Categories |
-|-------|-------------------|
-| ![Login](screenshots/login.png) | ![Browse](screenshots/browse-categories.png) |
+|Login | Browse the categories|
+|-------|---------------------|
+|
+) | ![Login](<img width="1206" height="750" alt="image" src="https://github.com/user-attachments/assets/0c07a456-e5a5-45ed-9a15-5ea51fe7ecc8" />)
+>
+>![Browse the categories](<img width="1206" height="750" alt="image" src="https://github.com/user-attachments/assets/97e019e6-4141-441e-94f5-f99b15a30b31" />)
+) |
 
 | Book Details | Librarian Dashboard |
 |--------------|---------------------|
-| ![Book details](screenshots/book-details.png) | ![Dashboard](screenshots/librarian-dashboard.png) |
+| ![Book details](<img width="1440" height="770" alt="image" src="https://github.com/user-attachments/assets/b36e5797-0423-4a91-8a5c-ac66e1cbbdeb" />
+) | ![Dashboard](<img width="1204" height="727" alt="image" src="https://github.com/user-attachments/assets/cb697549-151f-4374-bfa8-6b51bd2391d3" />
+) |
 
 ---
 
@@ -118,18 +124,22 @@ Then visit `http://localhost:8000`.
 
 ## Team
 
-| Name | Role |
-|------|------|
-| [Name] | [e.g. UI design / Front-end development] |
-| [Name] | [Role] |
+| Name   |
+|------ |
+| [Reem Alomar] | 
+| [Miriam Haider] |
+| [Jana Barrani] |
+| [Rand Gazzaz] |
+| [Mai Mudathir] |
+
+
+
 
 ---
 
 ## Course Information
 
-- **Course:** [Code and name]
-- **Instructor:** [Name]
-- **Semester:** [Term and year]
+- **Course:** Human Computer Interaction - CS213_APR25
 - **University:** The British University in Dubai
 
 ---
