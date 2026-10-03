@@ -1,6 +1,6 @@
 # LibraNet
 
-**HCI Deliverable ** · [Human Computer Interaction] · The British University in Dubai
+ ### HCI Deliverable  · Human Computer Interaction · The British University in Dubai
 
 LibraNet is a responsive, installable web application for a library. It supports separate experiences for students, librarians, and administrators: students can browse books by category, view book details, and make purchase or booking requests, while librarians manage incoming requests from a dashboard.
 
